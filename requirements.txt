@@ -1,0 +1,33 @@
+# === Requirements gabungan untuk SEMUA notebook di folder /Program/Belajar ===
+# Install dengan: pip install -r requirements.txt
+#
+# CATATAN VERSI PYTHON: gunakan Python 3.12 (bukan 3.14). Beberapa library
+# di bawah ini, khususnya gensim, belum menyediakan wheel resmi untuk
+# Python 3.14 yang masih sangat baru. Python 3.12 punya dukungan paling
+# matang di seluruh library berikut.
+
+# Inti NLP klasik
+nltk
+sastrawi
+scikit-learn
+
+# Word embeddings
+gensim
+
+# Transformer & deep learning
+# CATATAN: transformers DIPIN ke versi 4.x. Versi 5.x menghapus beberapa
+# task string pendek dari pipeline() yang dipakai di notebook-notebook ini
+# (misalnya "summarization" dan "translation" tanpa format khusus),
+# sehingga kode akan error KeyError "Unknown task ..." kalau pakai versi 5.
+transformers<5
+torch
+datasets
+evaluate
+accelerate
+
+# Evaluasi teks generatif
+rouge-score
+
+# Utilitas
+pandas
+huggingface_hub[cli]
