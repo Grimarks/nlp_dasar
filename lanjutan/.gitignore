@@ -1,0 +1,14 @@
+# Sistem / editor
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.idea/
+.vscode/
+.venv/
+venv/
+
+# Hasil training
+*.pt
+*.bin
+*.safetensors
+checkpoints/
